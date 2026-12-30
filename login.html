@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIMORA | Welcome Back</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <main class="login-page">
+
+        <div class="login-card">
+
+            <img
+                src="./images/aimora-lotus.png"
+                alt="AIMORA Logo"
+                class="login-logo"
+            >
+
+            <p class="eyebrow">YOUR PERSONAL LIFE PLANNER</p>
+
+            <h1>Welcome Back</h1>
+
+            <p class="subtitle">
+                Your journey continues here.
+            </p>
+
+            <form id="loginForm" action="login.php" method="POST">
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                    name="email"
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    required
+                    name="password"
+                    >
+
+                <button type="submit">
+                    Log In <span>→</span>
+                </button>
+
+            </form>
+
+            <p class="signup-link">
+                Don't have an account?
+                <a href="signup.html">Create Account</a>
+            </p>
+
+            <p class="footer-text">
+                Make room for everything you dream of.
+            </p>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

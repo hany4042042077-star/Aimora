@@ -1,0 +1,24 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local database files and backups
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+*.bak
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+# Local database configuration
+config.php
+db.php

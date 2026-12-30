@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIMORA | Create Account</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+
+    <main class="signup-page">
+        <div class="signup-card">
+
+            <img src="./images/aimora-lotus.png"
+                 alt="AIMORA Logo"
+                 class="signup-logo">
+
+            <p class="eyebrow">YOUR PERSONAL LIFE PLANNER</p>
+
+            <h1>Create Your Account</h1>
+            <p class="subtitle">A new chapter begins with you.</p>
+
+            <form id="signupForm" action="signup.php" method="POST">
+
+                <label for="fullName">Full Name</label>
+                <input
+                    type="text"
+                    id="fullName"
+                    name="full_name"
+                    placeholder="Enter your full name"
+                    required
+                >
+            
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+            
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Create a password"
+                    required
+                >
+            
+                <label for="confirmPassword">Confirm Password</label>
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    name="confirm_password"
+                    placeholder="Repeat your password"
+                    required
+                >
+            
+                <button type="submit">
+                    Create Account <span>→</span>
+                </button>
+            
+            </form>
+
+            <p class="login-link">
+                Already have an account?
+                <a href="login.html">Log in</a>
+            </p>
+
+            <p class="footer-text">
+                Make room for everything you dream of.
+            </p>
+
+        </div>
+    </main>
+
+</body>
+</html>

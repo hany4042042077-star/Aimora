@@ -1,0 +1,312 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --deep-teal: #174C4F;
+    --teal: #2A6262;
+    --gold: #C9A96A;
+    --cream: #F4F0E5;
+    --dark-text: #244E4D;
+    --soft-text: #778681;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--cream);
+    color: var(--dark-text);
+}
+
+/* Main Page */
+
+.welcome-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 35px 20px;
+    background:
+        radial-gradient(circle at 15% 20%, #E6E9D9 0%, transparent 35%),
+        radial-gradient(circle at 85% 80%, #D7E8DE 0%, transparent 38%),
+        linear-gradient(135deg, #F7F3E9, #E8EEE5);
+}
+
+/* Decorative Shapes */
+
+.decor {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.decor-one {
+    width: 390px;
+    height: 390px;
+    border: 1px solid rgba(201, 169, 106, 0.35);
+    top: -170px;
+    left: -120px;
+}
+
+.decor-one::before {
+    content: "";
+    position: absolute;
+    width: 270px;
+    height: 270px;
+    border: 1px solid rgba(23, 76, 79, 0.12);
+    border-radius: 50%;
+    top: 55px;
+    left: 55px;
+}
+
+.decor-two {
+    width: 330px;
+    height: 330px;
+    border: 1px solid rgba(23, 76, 79, 0.15);
+    bottom: -160px;
+    right: -100px;
+}
+
+.decor-two::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border: 1px solid rgba(201, 169, 106, 0.3);
+    border-radius: 50%;
+    top: 50px;
+    left: 50px;
+}
+
+/* Welcome Card */
+
+.welcome-card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 570px;
+    min-height: 650px;
+    padding: 55px 55px 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.58);
+    border: 1px solid rgba(201, 169, 106, 0.4);
+    border-radius: 28px;
+    box-shadow:
+        0 25px 65px rgba(23, 76, 79, 0.10),
+        inset 0 0 35px rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(12px);
+}
+
+/* Logo */
+
+.welcome-logo {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+/* Small Heading */
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: var(--teal);
+    margin-bottom: 15px;
+}
+
+/* Main Title */
+
+.welcome-card h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 65px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    color: var(--deep-teal);
+    line-height: 1.15;
+}
+
+/* Gold Line */
+
+.gold-line {
+    width: 85px;
+    height: 2px;
+    background: var(--gold);
+    margin: 20px auto;
+}
+
+/* Slogan */
+
+.welcome-card h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 25px;
+    font-weight: 400;
+    color: var(--teal);
+    margin-bottom: 18px;
+}
+
+/* Description */
+
+.description {
+    max-width: 365px;
+    font-size: 13px;
+    line-height: 2;
+    color: var(--soft-text);
+    margin-bottom: 32px;
+}
+
+/* Enter Button */
+
+.enter-button {
+    width: 230px;
+    min-height: 53px;
+    border: none;
+    border-radius: 8px;
+    background: var(--deep-teal);
+    color: #F7F2E8;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(23, 76, 79, 0.18);
+    transition: all 0.3s ease;
+}
+
+.enter-button span {
+    color: var(--gold);
+    font-size: 18px;
+    margin-left: 10px;
+}
+
+.enter-button:hover {
+    background: var(--teal);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(23, 76, 79, 0.23);
+}
+
+/* Footer */
+
+.footer-text {
+    margin-top: 32px;
+    font-family: 'DM Serif Display', serif;
+    font-size: 13px;
+    font-style: italic;
+    color: #A28B61;
+    letter-spacing: 0.3px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .welcome-card {
+        min-height: 570px;
+        padding: 40px 22px;
+        border-radius: 22px;
+    }
+
+    .welcome-logo {
+        width: 95px;
+        height: 95px;
+    }
+
+    .welcome-card h1 {
+        font-size: 49px;
+    }
+
+    .welcome-card h2 {
+        font-size: 21px;
+    }
+
+    .description {
+        font-size: 12px;
+    }
+
+    .decor-one {
+        width: 250px;
+        height: 250px;
+    }
+
+    .decor-two {
+        width: 230px;
+        height: 230px;
+    }
+}
+/* AIMORA - SOFT SIDEBAR ANIMATION */
+
+.nav-item {
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease,
+        color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.nav-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(23, 80, 80, 0.10);
+}
+
+.nav-item.active {
+    transition: all 0.35s ease;
+}
+
+.nav-item img {
+    transition: transform 0.3s ease;
+}
+
+.nav-item:hover img {
+    transform: scale(1.06);
+}
+
+/* SOFT PAGE TRANSITION */
+
+body {
+    animation: pageSlideIn 0.35s ease-out both;
+}
+
+@keyframes pageSlideIn {
+    from {
+        transform: translateY(8px);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+::view-transition-old(root) {
+    animation: pageFadeOut 0.25s ease both;
+}
+
+::view-transition-new(root) {
+    animation: pageFadeIn 0.45s ease both;
+}
+
+@keyframes pageFadeOut {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+@keyframes pageFadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

@@ -1,0 +1,528 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #174C4F;
+    background: #F7F5EF;
+}
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    height: 100vh;
+    background: #174C4F;
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.sidebar-logo {
+    width: 100%;
+    height: 145px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.sidebar-logo img {
+    width: 107px;
+    height: 75px;
+    object-fit: contain;
+    display: block;
+}
+
+.brand-name {
+    position: absolute;
+    left: 55px;
+    top: 80px;
+    width: 131px;
+    height: 43px;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #C9A96A;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px 12px;
+}
+
+.nav-item {
+    height: 43px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 15px;
+    text-decoration: none;
+    color: #F5F3EA;
+    font-size: 16px;
+    border-radius: 9px;
+}
+
+.nav-item img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.nav-item.active {
+    background: #2A6262;
+}
+
+.sidebar-decoration {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 250px;
+    height: 342px;
+    pointer-events: none;
+}
+
+.sidebar-decoration img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: bottom left;
+}
+
+/* MAIN */
+
+.insights-main {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    min-height: 100vh;
+    padding: 55px 48px;
+    background: linear-gradient(
+        135deg,
+        #F7F2E9 0%,
+        #E8F0EC 52%,
+        #E3ECEB 100%
+    );
+}
+
+/* HEADER */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #243E3C;
+    margin-bottom: 8px;
+}
+
+.page-header p {
+    color: #8A8B83;
+    font-size: 17px;
+}
+
+.date-box {
+    background: #F0EBDD;
+    color: #A46E62;
+    padding: 13px 17px;
+    border-radius: 12px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* STAT CARDS */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 38px;
+}
+
+.stat-card {
+    height: 150px;
+    background: #F0EBDD;
+    border-radius: 15px;
+    padding: 22px;
+}
+
+.stat-card h3 {
+    font-size: 19px;
+    font-weight: 600;
+    color: #315D58;
+    margin-bottom: 27px;
+}
+
+.stat-card strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    color: #263D3B;
+}
+
+/* WEEKLY OVERVIEW */
+
+.weekly-section {
+    margin-bottom: 38px;
+}
+
+.weekly-section > h2 {
+    font-size: 23px;
+    color: #285653;
+    margin-bottom: 10px;
+}
+
+.weekly-card {
+    height: 320px;
+    background: #F0EBDD;
+    border-radius: 15px;
+    padding: 20px 17px;
+}
+
+.weekly-card h3 {
+    font-size: 18px;
+    color: #315D58;
+    margin-bottom: 24px;
+}
+
+.bar-chart {
+    display: flex;
+    height: 235px;
+    gap: 12px;
+}
+
+.chart-y-labels {
+    width: 48px;
+    height: 160px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-right: 5px;
+    color: #999991;
+    font-size: 12px;
+}
+
+.chart-content {
+    flex: 1;
+    height: 190px;
+    position: relative;
+}
+
+.chart-grid-lines {
+    position: absolute;
+    transform: translateY(24px);    
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 134px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    pointer-events: none;
+}
+
+.chart-grid-lines span {
+    display: block;
+    width: 100%;
+    border-top: 1px solid rgba(120, 130, 120, 0.13);
+}
+
+.bars {
+    position: relative;
+    z-index: 1;
+    height: 190px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.bar-item {
+    flex: 1;
+    height: 190px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+}
+
+.bar-value {
+    font-size: 14px;
+    font-weight: 600;
+    color: #315D58;
+    margin-bottom: 7px;
+}
+
+.bar {
+    width: 60px;
+    max-width: 75%;
+    border-radius: 8px 8px 0 0;
+}
+
+.bar-1 {
+    height: 114px;
+    background: #164D5B;
+}
+
+.bar-2 {
+    height: 190px;
+    background: #08616B;
+}
+
+.bar-3 {
+    height: 76px;
+    background: #07818B;
+}
+
+.bar-4 {
+    height: 104.5px;
+    background: #16A3A0;
+}
+
+.bar-5 {
+    height: 123.5px;
+    background: #62BFB1;
+}
+
+.bar-6 {
+    height: 66.5px;
+    background: #60C2B2;
+}
+
+.bar-7 {
+    height: 152px;
+    background: #A4DCD1;
+}
+
+.bar-day {
+    font-size: 14px;
+    color: #788780;
+    margin-top: 15px;
+}
+
+/* BOTTOM CARDS */
+
+.bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 20px;
+    align-items: stretch;
+}
+
+.goal-progress-card,
+.habit-consistency-card {
+    height: 220px;
+    background: #F0EBDD;
+    border-radius: 15px;
+    padding: 22px;
+}
+
+.goal-progress-card h2,
+.habit-consistency-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: #315D58;
+    margin-bottom: 18px;
+}
+
+.goal-progress-card p,
+.habit-consistency-card p {
+    font-size: 14px;
+    color: #82948A;
+    margin-bottom: 16px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 12px;
+    background: #D8E0D9;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 50%;
+    height: 100%;
+    background: #6D9A8B;
+    border-radius: 20px;
+}
+
+.progress-value {
+    display: block;
+    font-size: 13px;
+    color: #63877E;
+    margin-top: 13px;
+}
+
+/* HABIT LINE CHART */
+
+.line-chart {
+    width: 100%;
+    height: 105px;
+}
+
+.line-chart svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.line-baseline {
+    stroke: rgba(120, 130, 120, 0.15);
+    stroke-width: 1;
+}
+
+.habit-line {
+    fill: none;
+    stroke: #536F83;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.line-chart circle {
+    fill: #536F83;
+}
+
+.line-days {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5px;
+    margin-top: 4px;
+    color: #999991;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+    .insights-main {
+        padding: 40px 28px;
+    }
+
+    .bottom-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 760px) {
+    .insights-main {
+        margin-left: 190px;
+        width: calc(100% - 190px);
+        padding: 28px 18px;
+    }
+
+    .sidebar {
+        width: 190px;
+        min-width: 190px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bottom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-header {
+        flex-direction: column;
+        gap: 18px;
+    }
+}
+/* AIMORA - SOFT SIDEBAR ANIMATION */
+
+.nav-item {
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease,
+        color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.nav-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(23, 80, 80, 0.10);
+}
+
+.nav-item.active {
+    transition: all 0.35s ease;
+}
+
+.nav-item img {
+    transition: transform 0.3s ease;
+}
+
+.nav-item:hover img {
+    transform: scale(1.06);
+}
+
+/* SOFT PAGE TRANSITION */
+
+body {
+    animation: pageSlideIn 0.35s ease-out both;
+}
+
+@keyframes pageSlideIn {
+    from {
+        transform: translateY(8px);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+::view-transition-old(root) {
+    animation: pageFadeOut 0.25s ease both;
+}
+
+::view-transition-new(root) {
+    animation: pageFadeIn 0.45s ease both;
+}
+
+@keyframes pageFadeOut {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+@keyframes pageFadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
